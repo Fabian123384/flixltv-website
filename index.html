@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>FlixlTV Community</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    background:linear-gradient(to bottom,#87CEEB,#4CAF50);
+    min-height:100vh;
+    color:white;
+}
+
+/* HEADER */
+
+header{
+    text-align:center;
+    padding:80px 20px;
+    background:rgba(0,0,0,0.5);
+}
+
+header h1{
+    font-size:4rem;
+    text-shadow:4px 4px #000;
+}
+
+header p{
+    margin-top:10px;
+    font-size:1.2rem;
+}
+
+/* NAVIGATION */
+
+nav{
+    background:#2e7d32;
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:12px;
+    padding:20px;
+}
+
+nav button{
+    padding:15px 25px;
+    border:none;
+    cursor:pointer;
+
+    background:#4CAF50;
+    color:white;
+
+    font-weight:bold;
+    font-size:1rem;
+
+    border:4px solid #1B5E20;
+
+    box-shadow:4px 4px 0px #0d3d11;
+}
+
+nav button:hover{
+    transform:translateY(-3px);
+}
+
+/* CONTENT */
+
+.section{
+    display:none;
+    max-width:1200px;
+    margin:30px auto;
+    padding:20px;
+}
+
+.active{
+    display:block;
+}
+
+.card{
+    background:rgba(20,20,20,0.8);
+    padding:25px;
+    border-radius:15px;
+    border:3px solid #4CAF50;
+}
+
+.card h2{
+    margin-bottom:15px;
+}
+
+iframe{
+    width:100%;
+    border:none;
+    border-radius:12px;
+}
+
+.link-button{
+    display:inline-block;
+
+    margin-top:20px;
+    padding:15px 25px;
+
+    text-decoration:none;
+    color:white;
+    font-weight:bold;
+
+    border-radius:10px;
+}
+
+.twitch{
+    background:#9146FF;
+}
+
+.youtube{
+    background:#FF0000;
+}
+
+.discord{
+    background:#5865F2;
+}
+
+footer{
+    text-align:center;
+    padding:30px;
+    background:#1B5E20;
+    margin-top:30px;
+}
+
+/* MOBILE */
+
+@media(max-width:700px){
+
+header h1{
+    font-size:2.5rem;
+}
+
+nav button{
+    width:100%;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<h1>⛏️ FlixlTV</h1>
+
+<p>
+Minecraft • Community • Twitch • YouTube
+</p>
+
+</header>
+
+<nav>
+
+<button onclick="showPage('home')">
+🏠 Start
+</button>
+
+<button onclick="showPage('twitch')">
+📺 Twitch
+</button>
+
+<button onclick="showPage('youtube')">
+🎥 YouTube
+</button>
+
+<button onclick="showPage('discord')">
+💬 Discord
+</button>
+
+<button onclick="showPage('smp')">
+🏰 FlixSMP
+</button>
+
+</nav>
+
+<!-- START -->
+
+<div id="home" class="section active">
+
+<div class="card">
+
+<h2>Willkommen bei FlixlTV</h2>
+
+<p>
+Willkommen auf der offiziellen Community-Webseite.
+Hier findest du Streams, Videos, Events und den Discord-Server.
+</p>
+
+</div>
+
+</div>
+
+<!-- TWITCH -->
+
+<div id="twitch" class="section">
+
+<div class="card">
+
+<h2>📺 Twitch</h2>
+
+<p>
+Besuche den Twitch-Kanal von FlixlTV.
+</p>
+
+<a class="link-button twitch"
+href="https://www.twitch.tv/flixltv"
+target="_blank">
+
+Twitch öffnen
+
+</a>
+
+</div>
+
+</div>
+
+<!-- YOUTUBE -->
+
+<div id="youtube" class="section">
+
+<div class="card">
+
+<h2>🎥 YouTube</h2>
+
+<p>
+Schaue die neuesten Videos von FlixlTV.
+</p>
+
+<a class="link-button youtube"
+href="https://www.youtube.com/@FlixlTV"
+target="_blank">
+
+YouTube öffnen
+
+</a>
+
+</div>
+
+</div>
+
+<!-- DISCORD -->
+
+<div id="discord" class="section">
+
+<div class="card">
+
+<h2>💬 Discord</h2>
+
+<p>
+Tritt der Community auf Discord bei.
+</p>
+
+<a class="link-button discord"
+href="https://discord.gg/JkdhhnG9C"
+target="_blank">
+
+Discord beitreten
+
+</a>
+
+</div>
+
+</div>
+
+<!-- SMP -->
+
+<div id="smp" class="section">
+
+<div class="card">
+
+<h2>🏰 FlixSMP</h2>
+
+<p>
+Willkommen beim FlixSMP!
+
+Hier findest du Community-Projekte,
+Events und gemeinsame Minecraft-Abenteuer.
+</p>
+
+<br>
+
+<ul>
+
+<li>✅ Survival</li>
+<li>✅ Community-Projekte</li>
+<li>✅ Events</li>
+<li>✅ Discord-Anbindung</li>
+<li>✅ Minispiele</li>
+
+</ul>
+
+</div>
+
+</div>
+
+<footer>
+
+© FlixlTV Community Webseite
+
+</footer>
+
+<script>
+
+function showPage(pageId){
+
+const sections =
+document.querySelectorAll('.section');
+
+sections.forEach(section => {
+
+section.classList.remove('active');
+
+});
+
+document
+.getElementById(pageId)
+.classList.add('active');
+
+}
+
+</script>
+
+</body>
+</html>
