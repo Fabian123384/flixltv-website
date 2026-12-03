@@ -1,0 +1,63 @@
+body{
+    margin:0;
+    font-family:Arial,sans-serif;
+    background:#4CAF50;
+    color:white;
+}
+
+.hero{
+    text-align:center;
+    padding:100px 20px;
+    background:
+    linear-gradient(rgba(0,0,0,.5),
+    rgba(0,0,0,.5)),
+    url("images/minecraft-bg.jpg");
+    background-size:cover;
+    background-position:center;
+}
+
+.hero h1{
+    font-size:5rem;
+    text-shadow:4px 4px #000;
+}
+
+nav{
+    display:flex;
+    justify-content:center;
+    gap:10px;
+    padding:20px;
+    background:#2e7d32;
+    flex-wrap:wrap;
+}
+
+nav button{
+    padding:15px 25px;
+    border:none;
+    cursor:pointer;
+    background:#66BB6A;
+    color:white;
+    font-weight:bold;
+}
+
+.page{
+    display:none;
+    max-width:1200px;
+    margin:30px auto;
+    padding:20px;
+}
+
+.active{
+    display:block;
+}
+
+.card{
+    background:#1f2937;
+    padding:25px;
+    border-radius:15px;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    background:#1b5e20;
+}
