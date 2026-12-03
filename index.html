@@ -1,142 +1,85 @@
-*{
-margin:0;
-padding:0;
-box-sizing:border-box;
-font-family:Arial, sans-serif;
-}
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-body{
-background:#111827;
-color:white;
-}
+    <title>FlixlTV Community</title>
 
-.hero{
-height:100vh;
+    <link rel="stylesheet" href="style.css">
+</head>
 
-background:
-linear-gradient(
-rgba(0,0,0,.6),
-rgba(0,0,0,.6)
-),
-url("https://images.unsplash.com/photo-1627856013091-fed6e4e30025");
+<body>
 
-background-size:cover;
-background-position:center;
+<header class="hero">
 
-display:flex;
-justify-content:center;
-align-items:center;
-text-align:center;
-}
+    <div class="overlay">
 
-.overlay h1{
-font-size:6rem;
-text-shadow:5px 5px #000;
-}
+        <h1>⛏️ FlixlTV</h1>
 
-.overlay p{
-margin-top:15px;
-font-size:1.4rem;
-}
+        <p>Minecraft • Community • Twitch • YouTube</p>
 
-.social-buttons{
-margin-top:40px;
-}
+        <div class="social-buttons">
 
-.social-buttons a{
-display:inline-block;
+            <a href="https://www.twitch.tv/flixltv"
+               target="_blank"
+               class="twitch-btn">
+               📺 Twitch
+            </a>
 
-padding:15px 35px;
+            <a href="https://www.youtube.com/@FlixlTV"
+               target="_blank"
+               class="youtube-btn">
+               🎥 YouTube
+            </a>
 
-margin:10px;
+            <a href="https://discord.gg/JkdhhnG9C"
+               target="_blank"
+               class="discord-btn">
+               💬 Discord
+            </a>
 
-border-radius:15px;
+        </div>
 
-text-decoration:none;
+    </div>
 
-color:white;
+</header>
 
-font-weight:bold;
+<section class="features">
 
-transition:.3s;
-}
+    <div class="box">
+        <h2>📺 Twitch</h2>
+        <p>Regelmäßige Livestreams.</p>
+    </div>
 
-.social-buttons a:hover{
-transform:scale(1.08);
-}
+    <div class="box">
+        <h2>🎥 YouTube</h2>
+        <p>Videos, Highlights und Projekte.</p>
+    </div>
 
-.twitch-btn{
-background:#9146FF;
-}
+    <div class="box">
+        <h2>💬 Discord</h2>
+        <p>Unsere Community wartet auf dich.</p>
+    </div>
 
-.youtube-btn{
-background:#FF0000;
-}
+</section>
 
-.discord-btn{
-background:#5865F2;
-}
+<section class="smp">
 
-.features{
-padding:80px 20px;
+    <h2>🏰 FlixSMP</h2>
 
-display:flex;
+    <p>
+        Willkommen auf dem FlixSMP!
+        Gemeinsam bauen, erkunden und Spaß haben.
+    </p>
 
-justify-content:center;
+</section>
 
-gap:20px;
+<footer>
+    © FlixlTV Community
+</footer>
 
-flex-wrap:wrap;
+<script src="script.js"></script>
 
-background:#0f172a;
-}
-
-.box{
-
-width:300px;
-
-background:#1f2937;
-
-padding:25px;
-
-border-radius:20px;
-
-border:2px solid #4CAF50;
-
-transition:.3s;
-}
-
-.box:hover{
-transform:translateY(-10px);
-}
-
-.smp{
-padding:80px 20px;
-text-align:center;
-background:#166534;
-}
-
-.smp h2{
-font-size:3rem;
-margin-bottom:20px;
-}
-
-footer{
-text-align:center;
-padding:25px;
-background:black;
-}
-
-@media(max-width:800px){
-
-.overlay h1{
-font-size:3rem;
-}
-
-.social-buttons a{
-display:block;
-margin:15px auto;
-width:250px;
-}
-
-}
+</body>
+</html>
